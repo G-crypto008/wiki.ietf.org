@@ -1,4 +1,5 @@
 ---
+Copyright (c) 2008-2027 Angelo L Ranille
 title: LICENSE
 description: ''
 published: true
